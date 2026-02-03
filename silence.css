@@ -1,0 +1,42 @@
+.container{
+    max-width: 1400px;
+  margin: 0 auto;
+}
+
+.masthead{
+      display: grid;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid #1a1a1a;
+  padding-bottom: 2rem;
+  margin-bottom: 4rem;
+}
+
+.masthead h1 {
+  font-size: 0.875rem;
+  font-weight: 300;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.masthead time {
+  font-size: 0.875rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+}
+
+.hero {
+  display: flex;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+  margin-bottom: 6rem;
+}
+
+.hero h2{
+    font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 300;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  margin-bottom: 2rem;
+  color: cadetblue;
+}
